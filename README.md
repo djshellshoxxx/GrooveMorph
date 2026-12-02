@@ -1,5 +1,11 @@
 # GrooveMorph
 
+<!-- CDL branding -->
+<p><a href="https://djshellshoxxx.github.io/circuitdriftlabs/"><img src="branding/cdl-mark.svg" width="40" height="40" alt="Circuit Drift Labs"></a></p>
+
+**[Circuit Drift Labs](https://djshellshoxxx.github.io/circuitdriftlabs/)** · [All projects](https://djshellshoxxx.github.io/circuitdriftlabs/#projects) · [Branding guide](CDL-BRANDING.md)
+<!-- /CDL branding -->
+
 GrooveMorph is a beta-stage phrase-aware rhythmic audio effect. It provides four editable variations, seven rhythmic transformations, selectable musical/sample timing, presets, Euclid patterns, Print to WAV and an Easy mode.
 
 ## Current approved direction
